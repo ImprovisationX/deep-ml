@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T02:03:28.703Z",
+  "generated_at": "2026-12-07T09:12:50.650Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -831,6 +831,19 @@
       "last_pushed_at": "2026-11-21T02:03:24.652Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:311": {
+      "kind": "problem",
+      "id": "311",
+      "title": "Classify Critical Points Using Hessian Eigenvalues",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/311",
+      "path": "problems/0311-classify-critical-points-using-hessian-eigenvalues",
+      "first_solved_at": "2026-12-07T09:12:48.798Z",
+      "last_pushed_at": "2026-12-07T09:12:48.798Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
