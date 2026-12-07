@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:30:14.866Z",
+  "generated_at": "2026-12-07T09:43:53.478Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -855,6 +855,17 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-12-07T09:30:13.064Z",
       "last_pushed_at": "2026-12-07T09:30:13.064Z"
+    },
+    "math:25": {
+      "kind": "math",
+      "id": "25",
+      "title": "KL Divergence",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/25",
+      "path": "math/0025-kl-divergence",
+      "first_solved_at": "2026-12-07T09:43:51.732Z",
+      "last_pushed_at": "2026-12-07T09:43:51.732Z"
     }
   }
 }
